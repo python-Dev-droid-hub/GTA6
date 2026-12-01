@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { siteConfig } from "@/constants/site";
+import { PRODUCTION_SITE_URL, siteConfig } from "@/constants/site";
 
 export type BuildMetadataInput = {
   title?: string;
@@ -138,11 +138,10 @@ export function getSiteOrigin(): string {
   const url = siteConfig.url.replace(/\/$/, "");
   // Hard guard — sitemap must never advertise localhost to crawlers
   if (
-    (process.env.VERCEL_ENV === "production" ||
-      process.env.NODE_ENV === "production") &&
+    process.env.NODE_ENV === "production" &&
     /localhost|127\.0\.0\.1/i.test(url)
   ) {
-    return "https://www.grandtheftautocity.com";
+    return PRODUCTION_SITE_URL;
   }
   return url;
 }

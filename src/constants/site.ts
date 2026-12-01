@@ -9,6 +9,9 @@ export type NavGroup = {
   items: NavItem[];
 };
 
+/** Canonical production origin when env is missing or localhost. */
+export const PRODUCTION_SITE_URL = "https://grandtheftautocity.com";
+
 function resolveSiteUrl(): string {
   const normalize = (value: string) => value.replace(/\/$/, "");
   const isLocal = (value: string) =>
@@ -19,23 +22,8 @@ function resolveSiteUrl(): string {
     : "";
   if (explicit && !isLocal(explicit)) return explicit;
 
-  const prodHost = process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? normalize(process.env.VERCEL_PROJECT_PRODUCTION_URL)
-    : "";
-  if (prodHost && !isLocal(prodHost)) {
-    return prodHost.startsWith("http") ? prodHost : `https://${prodHost}`;
-  }
-
-  // Canonical production domain (never ship localhost in sitemap/robots/OG)
-  if (process.env.VERCEL_ENV === "production" || process.env.NODE_ENV === "production") {
-    return "https://www.grandtheftautocity.com";
-  }
-
-  const preview = process.env.VERCEL_URL
-    ? normalize(process.env.VERCEL_URL)
-    : "";
-  if (preview && !isLocal(preview)) {
-    return preview.startsWith("http") ? preview : `https://${preview}`;
+  if (process.env.NODE_ENV === "production") {
+    return PRODUCTION_SITE_URL;
   }
 
   return explicit && isLocal(explicit)

@@ -26,7 +26,7 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Grand Theft Auto City 6",
-    url: "https://www.grandtheftautocity.com/",
+    url: `${siteConfig.url.replace(/\/$/, "")}/`,
     logo: absoluteUrl(BRAND_LOGO_SRC),
     sameAs: socialLinks.map((link) => link.href),
     description: legal.shortDisclaimer,
