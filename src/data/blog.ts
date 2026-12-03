@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-side-missions-guide",
+    title:
+      "GTA 6 Side Missions Guide: Which Optional Activities Are Worth Completing?",
+    excerpt:
+      "Explore the GTA 6 side missions guide to discover optional activities, potential rewards, hidden encounters, and tips for making the most of Leonida.",
+    date: "2026-12-07",
+    publishAt: "2026-12-07T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-side-missions-guide.jpg",
+    coverAlt:
+      "Jason pointing at a motel noticeboard of missing posters and fishing flyers at sunset in Leonida — GTA 6 side missions guide",
+    coverTitle: "GTA 6 Side Missions Guide: Best Optional Activities & Rewards",
+    coverCaption:
+      "Priority side strands for cash, satire, and trophies, plus flyer and Snapmatic habits so missable encounters stay unlocked.",
+  },
+  {
     slug: "how-to-unlock-all-missions-in-gta-6",
     title:
       "How to Unlock All Missions in GTA 6 Without Missing Important Story Events?",
