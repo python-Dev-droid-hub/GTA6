@@ -46,7 +46,7 @@ export function AdsterraNativeBanner({
         async
         data-cfasync="false"
         src={ADSTERRA.native.scriptSrc}
-        {...{ fetchpriority: "high" }}
+        {...{ fetchPriority: "low" }}
       />
     </aside>
   );

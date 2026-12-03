@@ -20,6 +20,7 @@ const display = Barlow_Condensed({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   display: "swap",
+  preload: true,
 });
 
 const anton = Anton({
@@ -27,6 +28,7 @@ const anton = Anton({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
+  preload: false,
 });
 
 const bebas = Bebas_Neue({
@@ -34,13 +36,15 @@ const bebas = Bebas_Neue({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
+  preload: false,
 });
 
 const orbitron = Orbitron({
   variable: "--font-orbitron",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["500", "700"],
   display: "swap",
+  preload: false,
 });
 
 const sans = DM_Sans({
@@ -48,6 +52,7 @@ const sans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
+  preload: true,
 });
 
 const mono = IBM_Plex_Mono({
@@ -55,6 +60,7 @@ const mono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
   display: "swap",
+  preload: false,
 });
 
 const script = Pacifico({
@@ -62,6 +68,7 @@ const script = Pacifico({
   subsets: ["latin"],
   weight: "400",
   display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {

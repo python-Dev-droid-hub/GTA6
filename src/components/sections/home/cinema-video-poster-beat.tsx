@@ -87,7 +87,7 @@ export function CinemaVideoPosterBeat({
     video.defaultMuted = true;
     video.muted = true;
     video.playsInline = true;
-    video.preload = "auto";
+    video.preload = "none";
     seekRef.current = createVideoScrubSeek();
     activeRef.current = false;
 
@@ -137,16 +137,33 @@ export function CinemaVideoPosterBeat({
     video.addEventListener("loadeddata", onLoadedData);
     video.addEventListener("canplay", revealVideo, { once: true });
 
-    // Load once — do not reload on scroll enter
-    if (video.readyState < 1) {
-      try {
-        video.load();
-      } catch {
-        /* ignore */
+    let loadStarted = false;
+    const startVideoLoad = () => {
+      if (loadStarted) return;
+      loadStarted = true;
+      video.preload = "auto";
+      if (video.readyState < 1) {
+        try {
+          video.load();
+        } catch {
+          /* ignore */
+        }
+      } else {
+        arm();
       }
-    } else {
-      arm();
-    }
+    };
+
+    // Defer network fetch until the beat is near the viewport (poster stays LCP).
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          startVideoLoad();
+          io.disconnect();
+        }
+      },
+      { rootMargin: "320px 0px", threshold: 0.01 },
+    );
+    io.observe(section);
 
     const ctx = gsap.context(() => {
       const proxy = { t: 0 };
@@ -164,6 +181,7 @@ export function CinemaVideoPosterBeat({
           fastScrollEnd: true,
           onToggle: (self) => {
             activeRef.current = self.isActive;
+            if (self.isActive) startVideoLoad();
           },
           onUpdate: (self) => {
             activeRef.current = true;
@@ -181,6 +199,7 @@ export function CinemaVideoPosterBeat({
     const refreshId = requestAnimationFrame(() => ScrollTrigger.refresh());
 
     return () => {
+      io.disconnect();
       cancelAnimationFrame(refreshId);
       gsap.ticker.remove(tick);
       video.removeEventListener("seeked", onSeeked);

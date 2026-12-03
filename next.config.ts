@@ -17,6 +17,7 @@ const contentSecurityPolicy = [
   "form-action 'self' https:",
   "frame-ancestors 'self'",
   "frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://www.googletagmanager.com https://bauval.org https://*.bauval.org https://araplhn.org https://*.araplhn.org https://abscloud.org https://*.abscloud.org https://highperformanceformat.com https://*.highperformanceformat.com https://effectivecpmnetwork.com https://*.effectivecpmnetwork.com",
+  "upgrade-insecure-requests",
 ].join("; ");
 
 const nextConfig: NextConfig = {
@@ -121,8 +122,18 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           {
             key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
+            value:
+              "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
           },
+          {
+            key: "Strict-Transport-Security",
+            value: "max-age=63072000; includeSubDomains; preload",
+          },
+          {
+            key: "Cross-Origin-Opener-Policy",
+            value: "same-origin-allow-popups",
+          },
+          { key: "X-DNS-Prefetch-Control", value: "on" },
           {
             key: "Content-Security-Policy",
             value: contentSecurityPolicy,
@@ -140,6 +151,15 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/videos/(.*)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        source: "/_next/static/(.*)",
         headers: [
           {
             key: "Cache-Control",

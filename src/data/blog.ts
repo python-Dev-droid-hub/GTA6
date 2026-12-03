@@ -36,6 +36,289 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-police-chase-guide",
+    title:
+      "GTA 6 Police Chase Guide: How to Lose the Police During Difficult Pursuits?",
+    excerpt:
+      "Learn how to lose the police in GTA 6 story mode, understand Wanted Levels, manage local Heat, and navigate vehicle recognition during difficult pursuits.",
+    date: "2026-12-20",
+    publishAt: "2026-12-20T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-police-chase-guide.jpg",
+    coverAlt:
+      "Purple muscle car fleeing police cruisers and a helicopter searchlight on a rainy Vice City coastal highway — GTA 6 police chase guide",
+    coverTitle: "GTA 6 Police Chase Guide: How to Lose the Police",
+    coverCaption:
+      "Break line of sight, read flashing Wanted Stars and Heat, and clear vehicle or outfit recognition icons.",
+  },
+  {
+    slug: "gta-6-best-weapons",
+    title:
+      "GTA 6 Best Weapons: Which Guns Are Most Effective for Different Missions?",
+    excerpt:
+      "Discover the best weapons in GTA 6, compare in-game gun ratings, explore story-mode loadouts, and choose weapons for different missions and combat ranges.",
+    date: "2026-12-19",
+    publishAt: "2026-12-19T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-best-weapons.jpg",
+    coverAlt:
+      "Customer inspecting pistols and rifles at a Leonida Ammu-Nation counter with Vice City outside — GTA 6 best weapons",
+    coverTitle: "GTA 6 Best Weapons: Top Guns and Mission Loadouts",
+    coverCaption:
+      "Mission-layout picks from early sidearms to Duke 556, Drifter, VF5, and FF-50 for long sightlines.",
+  },
+  {
+    slug: "gta-6-jason-guide",
+    title: "GTA 6 Jason Guide: Skills, Gameplay, Missions and Character Details",
+    excerpt:
+      "Explore our GTA 6 Jason guide to learn about Jason Duval, character skills, strength training, Focus abilities, early missions, and story progression.",
+    date: "2026-12-19",
+    publishAt: "2026-12-19T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-jason-guide.jpg",
+    coverAlt:
+      "Jason Duval after a workout at a Leonida Keys waterfront safehouse with weights, a bike, and a fishing boat — GTA 6 Jason guide",
+    coverTitle: "GTA 6 Jason Guide: Skills, Abilities, Gameplay and Missions",
+    coverCaption:
+      "Early Keys free roam, strength and cardio training, Focus habits, Coffee Break switching, and Bret's Veteran Hunted.",
+  },
+  {
+    slug: "gta-6-lucia-guide",
+    title:
+      "GTA 6 Lucia Guide: Abilities, Missions, Combat and Character Development",
+    excerpt:
+      "Explore our GTA 6 Lucia guide to learn about Lucia Caminos, character unlocks, Focus abilities, combat controls, early missions, and story development.",
+    date: "2026-12-18",
+    publishAt: "2026-12-18T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-lucia-guide.jpg",
+    coverAlt:
+      "Lucia Caminos leaning on a muscle car at sunset with the Vice City skyline behind her — GTA 6 Lucia guide",
+    coverTitle: "GTA 6 Lucia Guide: Abilities, Missions and Combat Tips",
+    coverCaption:
+      "Prologue unlock path, Focus and cover controls, Daily Driver, and how Lucia develops beside Jason.",
+  },
+  {
+    slug: "gta-6-animals-wildlife-guide",
+    title:
+      "GTA 6 Animals Guide: How to Discover Wildlife and Animal Encounters?",
+    excerpt:
+      "Explore our GTA 6 animals guide to discover wildlife locations, study animals with binoculars, find rare species, and work toward 100% completion.",
+    date: "2026-12-18",
+    publishAt: "2026-12-18T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-animals-wildlife-guide.jpg",
+    coverAlt:
+      "Explorer with binoculars on a Leonida boardwalk overlooking alligators, a bobcat, and birds in golden-hour wetlands — GTA 6 animals guide",
+    coverTitle: "GTA 6 Animals Guide: Wildlife Locations and Animal Studies",
+    coverCaption:
+      "Binocular study steps, three habitat routes, and how studies differ from Bret's Target Decks.",
+  },
+  {
+    slug: "gta-6-mystery-guide",
+    title:
+      "GTA 6 Mystery Guide: Strange Events, Unexplained Locations and Hidden Clues",
+    excerpt:
+      "Explore GTA 6 mysteries, including the Skunk Ape quest, Watson Bay bird clues, and Vice City portal. Discover hidden clues and investigation starting points.",
+    date: "2026-12-17",
+    publishAt: "2026-12-17T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-mystery-guide.jpg",
+    coverAlt:
+      "Investigator studying photos and maps by CRT TV during a Leonida thunderstorm — GTA 6 mystery guide",
+    coverTitle: "GTA 6 Mystery Guide: Strange Events and Hidden Clues",
+    coverCaption:
+      "Start points for Kirk's Skunk Ape quest, Watson Bay bird rooms, and the Vice City portal switch chain.",
+  },
+  {
+    slug: "gta-6-collectibles-guide",
+    title:
+      "GTA 6 Collectibles Guide: What Items Can Players Find Throughout the Map?",
+    excerpt:
+      "Explore our GTA 6 collectibles guide covering trading cards, hidden items, WAiNK scans, underwater discoveries, and collectibles for 100% completion.",
+    date: "2026-12-17",
+    publishAt: "2026-12-17T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-collectibles-guide.jpg",
+    coverAlt:
+      "Two women browsing a Vice City flea market stall of trading cards, magazines, watches, and a pink flamingo — GTA 6 collectibles guide",
+    coverTitle: "GTA 6 Collectibles Guide: Locations, Items and Discoveries",
+    coverCaption:
+      "100% checklist targets for WAiNK scans, card sets, flamingos, underwater discoveries, and Kenton treasure sets.",
+  },
+  {
+    slug: "gta-6-secret-locations",
+    title:
+      "GTA 6 Secret Locations: 15 Places Players Should Explore Across Leonida",
+    excerpt:
+      "Discover 15 GTA 6 secret locations across Leonida, including hidden buildings, underwater mysteries, unusual landmarks, and nighttime Easter eggs.",
+    date: "2026-12-16",
+    publishAt: "2026-12-16T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-secret-locations.jpg",
+    coverAlt:
+      "Explorer with a flashlight approaching the Ambrosia Spaceship House at night under a moonlit sky — GTA 6 secret locations",
+    coverTitle: "GTA 6 Secret Locations: 15 Hidden Places Across Leonida",
+    coverCaption:
+      "Fifteen story-mode stops from Vice City interiors to Watson Bay dives and nighttime Ambrosia sightings.",
+  },
+  {
+    slug: "gta-6-garage-guide",
+    title:
+      "GTA 6 Garage Guide: How to Store, Organize and Manage Your Vehicles?",
+    excerpt:
+      "Explore our GTA 6 garage guide to unlock garages, compare locations and prices, store cars and motorcycles, and manage your registered vehicle collection.",
+    date: "2026-12-16",
+    publishAt: "2026-12-16T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-garage-guide.jpg",
+    coverAlt:
+      "Collector checking his phone in a luxury garage with supercars and a sport bike overlooking the Vice City skyline — GTA 6 garage guide",
+    coverTitle: "GTA 6 Garage Guide: Locations, Prices and Vehicle Storage",
+    coverCaption:
+      "Unlock Daily Driver storage, compare garage prices, organize your collection, and request rides with Scooter Bros.",
+  },
+  {
+    slug: "gta-6-car-damage-repair-guide",
+    title:
+      "GTA 6 Car Damage Guide: How Vehicle Damage Affects Driving and Repairs?",
+    excerpt:
+      "Learn how vehicle damage affects driving in GTA 6, check engine and tire conditions, discover repair locations, and restore damaged cars in story mode.",
+    date: "2026-12-15",
+    publishAt: "2026-12-15T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-car-damage-repair-guide.jpg",
+    coverAlt:
+      "Mechanic inspecting a wrecked green Bravado muscle car with a flat tire inside a Vice City Auto Repair shop — GTA 6 car damage guide",
+    coverTitle: "GTA 6 Car Damage Guide: Vehicle Damage and Repairs",
+    coverCaption:
+      "Engine states, tire failure handling, and when to use gas stations vs. Pay 'n' Spray or mod shops.",
+  },
+  {
+    slug: "gta-6-boat-watercraft-guide",
+    title:
+      "GTA 6 Boat and Watercraft Guide: How to Explore the Leonida Coastline?",
+    excerpt:
+      "Explore Leonida with our GTA 6 boat and watercraft guide. Discover boat locations, speedboats, jet skis, airboats, coastal routes, and driving controls.",
+    date: "2026-12-15",
+    publishAt: "2026-12-15T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-boat-watercraft-guide.jpg",
+    coverAlt:
+      "Speedboat, Seashark, and airboat on clear Leonida water with Vice City skyline and mangroves — GTA 6 boat and watercraft guide",
+    coverTitle: "GTA 6 Boat and Watercraft Guide: Locations and Exploration",
+    coverCaption:
+      "Key Lento launch, Vice City dock hops, Grassrivers airboats, and which craft to pick for each coastline leg.",
+  },
+  {
+    slug: "gta-6-driving-guide-high-speed-pursuits",
+    title:
+      "GTA 6 Driving Guide: How to Control Vehicles During High-Speed Pursuits?",
+    excerpt:
+      "Master GTA 6 driving controls for PS5 and Xbox. Learn braking, steering, handbrake turns, vehicle handling, and slide recovery during high-speed pursuits.",
+    date: "2026-12-14",
+    publishAt: "2026-12-14T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-driving-guide-high-speed-pursuits.jpg",
+    coverAlt:
+      "Driver's view of a neon Vice City chase on wet asphalt with police lights ahead — GTA 6 driving guide for high-speed pursuits",
+    coverTitle: "GTA 6 Driving Guide: Controls and High-Speed Pursuit Tips",
+    coverCaption:
+      "PS5 and Xbox brake vs. handbrake inputs, corner entry, slide recovery, and HUD habits for story-mode chases.",
+  },
+  {
+    slug: "gta-6-vehicle-locations",
+    title:
+      "GTA 6 Vehicle Locations: Where to Find the Best Cars, Bikes and Trucks?",
+    excerpt:
+      "Discover GTA 6 vehicle locations for the best cars, sport bikes, and pickup trucks. Explore reported spawn areas, hidden garages, and mission rewards.",
+    date: "2026-12-14",
+    publishAt: "2026-12-14T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-vehicle-locations.jpg",
+    coverAlt:
+      "Man checking his phone beside a purple sports car, tan pickup, and motorcycle in a Leonida shipping yard at sunset — GTA 6 vehicle locations",
+    coverTitle: "GTA 6 Vehicle Locations: Where to Find Cars, Bikes & Trucks",
+    coverCaption:
+      "Fixed finds, garage bikes, raceway spawns, and side-mission pickups mapped across Leonida.",
+  },
+  {
+    slug: "gta-6-rare-cars",
+    title: "How to Find and Keep Rare Cars in GTA 6?",
+    excerpt:
+      "Discover rare cars in GTA 6, explore hidden vehicle locations, learn about registration and tracker requirements, and build your exclusive car collection.",
+    date: "2026-12-13",
+    publishAt: "2026-12-13T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-rare-cars.jpg",
+    coverAlt:
+      "Man in a palm-print shirt viewing a red winged supercar in a waterfront garage at sunset — how to find and keep rare cars in GTA 6",
+    coverTitle: "GTA 6 Rare Cars Guide: Locations and How to Keep Them",
+    coverCaption:
+      "Named variant locations, WAiNK scans, Key Cloner and tracker registration routes for keeping rare finds.",
+  },
+  {
+    slug: "gta-6-fastest-cars",
+    title: "GTA 6 Fastest Cars: Which Vehicles Are Best for Speed and Racing?",
+    excerpt:
+      "Discover the fastest cars in GTA 6, compare reported top speeds, acceleration, and handling ratings, and find the best vehicles for competitive street racing.",
+    date: "2026-12-13",
+    publishAt: "2026-12-13T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-fastest-cars.jpg",
+    coverAlt:
+      "Man in sunglasses beside a blue supercar lined up with other supercars on a Vice City airport runway — GTA 6 fastest cars",
+    coverTitle: "GTA 6 Fastest Cars: Top Speeds and Best Racing Vehicles",
+    coverCaption:
+      "Published runway top speeds, Thrax variants, and Salton street-race picks for speed vs. handling.",
+  },
+  {
+    slug: "gta-6-street-racing-guide",
+    title: "GTA 6 Street Racing Guide: How to Find and Win Competitive Races?",
+    excerpt:
+      "Explore our GTA 6 street racing guide covering potential race locations, vehicle upgrades, racing events, driving strategies, and tips for winning races.",
+    date: "2026-12-12",
+    publishAt: "2026-12-12T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-street-racing-guide.jpg",
+    coverAlt:
+      "Blue muscle car leading a neon Vice City night street race with spectators and a helicopter overhead — GTA 6 street racing guide",
+    coverTitle: "GTA 6 Street Racing Guide: Locations, Cars and Winning Tips",
+    coverCaption:
+      "Hit 'N Run VC unlock path, Leonida race groups, car prep, and boost timing for consistent first-place finishes.",
+  },
+  {
+    slug: "gta-6-gambling-and-casino-activities",
+    title:
+      "GTA 6 Gambling and Casino Activities: What Players Can Explore in Vice City?",
+    excerpt:
+      "Explore GTA 6 gambling and casino activities, potential casino locations, story mode restrictions, alternative minigames, and future casino possibilities.",
+    date: "2026-12-12",
+    publishAt: "2026-12-12T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-gambling-and-casino-activities.jpg",
+    coverAlt:
+      "Two women and a gold sports car outside a purple-lit casino fountain at dusk in Vice City — GTA 6 gambling and casino activities",
+    coverTitle: "GTA 6 Gambling and Casino Activities: Vice City Guide",
+    coverCaption:
+      "Story-mode casino access, locked landmarks, and the side activities that replace table games across Leonida.",
+  },
+  {
+    slug: "gta-6-treasure-hunting",
+    title: "GTA 6 Treasure Hunting: How to Find Valuable Items Across Leonida?",
+    excerpt:
+      "Explore GTA 6 treasure hunting, discover potential shipwreck locations, underwater artifacts, rare collectibles, hidden treasures, and valuable rewards.",
+    date: "2026-12-11",
+    publishAt: "2026-12-11T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-treasure-hunting.jpg",
+    coverAlt:
+      "Scuba diver opening a gold-filled chest beside a Leonida shipwreck on the ocean floor — GTA 6 treasure hunting",
+    coverTitle: "GTA 6 Treasure Hunting Guide: Locations, Items & Rewards",
+    coverCaption:
+      "Kenton dive unlocks, metal detector sweeps, major wreck payouts, and shoreline collectibles for 100% progress.",
+  },
+  {
     slug: "gta-6-store-robbery-guide",
     title:
       "GTA 6 Store Robbery Guide: Which Shops Can Players Rob and Escape From?",
