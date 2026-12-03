@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-mission-rewards",
+    title:
+      "GTA 6 Mission Rewards: How Much Money and Progress Can Each Mission Give?",
+    excerpt:
+      "Explore GTA 6 mission rewards, potential cash payouts, chapter progression, banking strategies, and ways to maximize your earnings throughout Leonida.",
+    date: "2026-12-09",
+    publishAt: "2026-12-09T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-mission-rewards.jpg",
+    coverAlt:
+      "Two men in a Vice City penthouse with a briefcase of cash overlooking the sunset skyline — GTA 6 mission rewards",
+    coverTitle: "GTA 6 Mission Rewards: Money, Payouts and Story Progress",
+    coverCaption:
+      "Pocket cash, BuckMe, stash loot, Family Savings, and chapter payout ranges from early Leonida jobs to vault scores.",
+  },
+  {
     slug: "gta-6-save-game-guide",
     title:
       "GTA 6 Save Game Guide: How to Save, Load and Manage Your Progress?",
