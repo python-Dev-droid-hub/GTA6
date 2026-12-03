@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-to-unlock-all-missions-in-gta-6",
+    title:
+      "How to Unlock All Missions in GTA 6 Without Missing Important Story Events?",
+    excerpt:
+      "Learn how to unlock all missions in GTA 6, discover optional story events, manage campaign progression, and avoid missing important character encounters.",
+    date: "2026-12-07",
+    publishAt: "2026-12-07T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/how-to-unlock-all-missions-in-gta-6.png",
+    coverAlt:
+      "Jason and Lucia in bandanas aiming handguns during a Leonida store robbery — how to unlock all missions in GTA 6",
+    coverTitle: "How to Unlock All Missions in GTA 6 Without Missing Events",
+    coverCaption:
+      "Clear chapter side tasks, answer time-sensitive calls, switch protagonists, and keep rotating manual saves.",
+  },
+  {
     slug: "gta-6-final-mission-guide",
     title:
       "GTA 6 Final Mission Guide: How to Complete the Last Story Mission?",
