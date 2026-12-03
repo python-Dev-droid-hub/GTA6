@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-money-making-activities",
+    title:
+      "GTA 6 Money-Making Activities: Which Jobs and Side Hustles Are Worth Your Time?",
+    excerpt:
+      "Discover the best GTA 6 money-making activities, compare potential job payouts, explore profitable side hustles, and learn how to maximize your earnings.",
+    date: "2026-12-10",
+    publishAt: "2026-12-10T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-money-making-activities.jpg",
+    coverAlt:
+      "Jason counting cash beside a duffel of bills in a Leonida hangar with a prop plane at sunset — GTA 6 money-making activities",
+    coverTitle: "GTA 6 Money-Making Activities: Best Jobs & Side Hustles",
+    coverCaption:
+      "Ranked jobs by payout, unlock chapter, police risk, and verdict—from early car thefts to Chapter 4 vault farms.",
+  },
+  {
     slug: "how-to-make-money-fast-in-gta-6-after-main-story",
     title:
       "How to Make Money Fast in GTA 6 After Completing the Main Story?",
