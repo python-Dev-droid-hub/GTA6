@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-to-make-money-fast-in-gta-6-after-main-story",
+    title:
+      "How to Make Money Fast in GTA 6 After Completing the Main Story?",
+    excerpt:
+      "Discover how to make money fast in GTA 6 after the main story, with potential high-paying jobs, vehicle sales, side activities, and money-saving strategies.",
+    date: "2026-12-09",
+    publishAt: "2026-12-09T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/how-to-make-money-fast-in-gta-6-after-main-story.jpg",
+    coverAlt:
+      "Two men with sports cars and a duffel of cash on a Vice City waterfront at sunset — how to make money fast in GTA 6 after the main story",
+    coverTitle: "How to Make Money Fast in GTA 6 After the Main Story",
+    coverCaption:
+      "Bank vaults, gang ops, WAiNK car flips, races, and hunting loops for post-campaign Leonida cash.",
+  },
+  {
     slug: "gta-6-mission-rewards",
     title:
       "GTA 6 Mission Rewards: How Much Money and Progress Can Each Mission Give?",
