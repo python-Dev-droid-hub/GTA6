@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "can-you-buy-businesses-in-gta-6",
+    title:
+      "Can You Buy Businesses in GTA 6? Property and Business Possibilities Explained",
+    excerpt:
+      "Can you buy businesses in GTA 6? Explore property ownership, garages, safehouses, passive income possibilities, and potential future business features.",
+    date: "2026-12-10",
+    publishAt: "2026-12-10T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/can-you-buy-businesses-in-gta-6.jpg",
+    coverAlt:
+      "Wealthy man with gold chains and a phone beside a black SUV outside a Vice City garage at sunset — can you buy businesses in GTA 6",
+    coverTitle: "Can You Buy Businesses in GTA 6? Property Ownership Guide",
+    coverCaption:
+      "Story-mode business ownership vs. buyable garages, safehouses, and active money loops across Leonida.",
+  },
+  {
     slug: "gta-6-money-making-activities",
     title:
       "GTA 6 Money-Making Activities: Which Jobs and Side Hustles Are Worth Your Time?",
