@@ -36,6 +36,53 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-final-mission-guide",
+    title:
+      "GTA 6 Final Mission Guide: How to Complete the Last Story Mission?",
+    excerpt:
+      "Explore our GTA 6 final mission guide, covering mission preparation, combat strategies, escape sequences, possible ending choices, and post-story gameplay.",
+    date: "2026-12-06",
+    publishAt: "2026-12-06T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-final-mission-guide.jpg",
+    coverAlt:
+      "Jason and Lucia on a rainy Vice City rooftop with rifles as a police helicopter searchlight sweeps the skyline — GTA 6 final mission guide",
+    coverTitle: "GTA 6 Final Mission Guide: How to Complete the Last Mission",
+    coverCaption:
+      "Penthouse assault prep, dual-protagonist combat, bridge choice, and post-credits free roam for The End of the Road.",
+  },
+  {
+    slug: "gta-6-story-ending-explained",
+    title: "GTA 6 Story Ending Explained: What Happens to Jason and Lucia?",
+    excerpt:
+      "Explore GTA 6 story ending theories, Jason and Lucia's possible fates, alternate endings, major story choices, and what could happen after the final mission.",
+    date: "2026-12-06",
+    publishAt: "2026-12-06T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-story-ending-explained.jpg",
+    coverAlt:
+      "Jason and Lucia on a Vice City pier at sunset with a duffel bag, muscle car, and Ferris wheel skyline — GTA 6 story ending explained",
+    coverTitle: "GTA 6 Story Ending Explained: All Jason and Lucia Endings",
+    coverCaption:
+      "Relationship level, criminal profile, BuckMe! savings, and final-mission choices that shape Jason and Lucia's endings.",
+  },
+  {
+    slug: "gta-6-complete-walkthrough",
+    title:
+      "GTA 6 Complete Walkthrough: How to Finish the Main Story Missions Step by Step?",
+    excerpt:
+      "Follow this GTA 6 complete walkthrough to explore main story missions, prepare for challenging encounters, avoid common mistakes, and progress through Leonida.",
+    date: "2026-12-05",
+    publishAt: "2026-12-05T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-complete-walkthrough.jpg",
+    coverAlt:
+      "Two men planning an operation over a Leonida coastal map under a wooden shelter at sunset — GTA 6 complete walkthrough",
+    coverTitle: "GTA 6 Complete Walkthrough: Main Story & Mission Guide",
+    coverCaption:
+      "Five-chapter campaign overview, mission markers, chapter steps, and save habits for Jason and Lucia across Leonida.",
+  },
+  {
     slug: "gta-6-performance-guide-graphics-fps-settings",
     title:
       "GTA 6 Performance Guide: How to Improve Graphics, Frame Rates, and Gameplay Smoothness?",
