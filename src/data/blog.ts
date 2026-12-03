@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-100-percent-completion-guide",
+    title:
+      "GTA 6 100% Completion Guide: What Do You Need to Finish Everything?",
+    excerpt:
+      "Explore our GTA 6 100% completion guide covering story missions, collectibles, side activities, exploration, challenges, and completionist strategies.",
+    date: "2026-12-08",
+    publishAt: "2026-12-08T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-100-percent-completion-guide.jpg",
+    coverAlt:
+      "Two women at a Leonida overlook with a purple sports car, map, and camera facing the Vice City skyline — GTA 6 100% completion guide",
+    coverTitle: "GTA 6 100% Completion Guide: Full Checklist & Requirements",
+    coverCaption:
+      "35 checklist requirements across story tasks, exploration activities, and discovery after the 91-mission campaign.",
+  },
+  {
     slug: "gta-6-side-missions-guide",
     title:
       "GTA 6 Side Missions Guide: Which Optional Activities Are Worth Completing?",
