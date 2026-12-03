@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-store-robbery-guide",
+    title:
+      "GTA 6 Store Robbery Guide: Which Shops Can Players Rob and Escape From?",
+    excerpt:
+      "Explore our GTA 6 store robbery guide covering potential robbable shops, locations, mission unlocks, cash rewards, and in-game wanted-level mechanics.",
+    date: "2026-12-11",
+    publishAt: "2026-12-11T10:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-store-robbery-guide.jpg",
+    coverAlt:
+      "Jason and Lucia outside a shattered jewelry storefront at night with a getaway muscle car and police lights — GTA 6 store robbery guide",
+    coverTitle: "GTA 6 Store Robbery Guide: Shops, Locations and Rewards",
+    coverCaption:
+      "Shop unlocks by chapter, payout ranges, key tools, and a clean escape routine for Leonida stick-ups.",
+  },
+  {
     slug: "can-you-buy-businesses-in-gta-6",
     title:
       "Can You Buy Businesses in GTA 6? Property and Business Possibilities Explained",
