@@ -36,6 +36,22 @@ export const blogCategories: { id: BlogCategory; label: string }[] = [
 /** Source list — may include drafts / future scheduled posts. */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "gta-6-save-game-guide",
+    title:
+      "GTA 6 Save Game Guide: How to Save, Load and Manage Your Progress?",
+    excerpt:
+      "Learn how to save and load your progress in GTA 6, manage manual save slots, understand autosave, and protect your game data on PS5 and Xbox Series X|S.",
+    date: "2026-12-08",
+    publishAt: "2026-12-08T22:55:00+05:00",
+    category: "updates",
+    coverSrc: "/images/blog/gta-6-save-game-guide.jpg",
+    coverAlt:
+      "Jason at a marina desk with a laptop showing a coastal skyline during rain — GTA 6 save game guide",
+    coverTitle: "GTA 6 Save Game Guide: How to Save and Load Your Progress",
+    coverCaption:
+      "15 manual slots, autosave behavior, save locks, and cloud sync tips for PS5 and Xbox Series X|S.",
+  },
+  {
     slug: "gta-6-100-percent-completion-guide",
     title:
       "GTA 6 100% Completion Guide: What Do You Need to Finish Everything?",
